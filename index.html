@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kyi Soe Han | AMHS Engineer, Singapore</title>
+<meta name="description" content="Kyi Soe Han, AMHS engineer in Singapore. Murata OHT maintenance, vehicle recovery and AMHS installation in semiconductor cleanrooms.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0E2A47;
+    --ink: #1E3550;
+    --muted: #4F6378;
+    --cleanroom: #DCE9F5;
+    --paper: #F7FAFD;
+    --steel: #8A9BAE;
+    --amber: #E8A317;
+    --white: #FFFFFF;
+    --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+    --sans: "IBM Plex Sans", "Segoe UI", Arial, sans-serif;
+    --wrap: 1120px;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: var(--sans);
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    color: var(--ink);
+    background: var(--white);
+  }
+  img { max-width: 100%; height: auto; display: block; }
+  figure { margin: 0; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; }
+  h1, h2, h3 { font-family: var(--serif); color: var(--navy); line-height: 1.15; margin: 0; }
+  h2 { font-size: clamp(1.9rem, 3.4vw, 2.6rem); font-weight: 700; }
+  h3 { font-size: 1.35rem; font-weight: 600; }
+  p { margin: 0; }
+  .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 1.5rem; }
+  .skip { position: absolute; left: -999px; top: 0; background: var(--navy); color: var(--white); padding: .6rem 1rem; z-index: 10; }
+  .skip:focus { left: 1rem; top: 1rem; }
+
+  /* ---------- Hero ---------- */
+  .hero { background: var(--navy); color: var(--cleanroom); overflow: hidden; padding-bottom: 4.5rem; }
+  .rail { position: relative; height: 92px; }
+  .rail::before, .rail::after {
+    content: ""; position: absolute; left: 0; right: 0; height: 3px; background: var(--steel); opacity: .55;
+  }
+  .rail::before { top: 22px; }
+  .rail::after { top: 30px; }
+  .oht {
+    position: absolute; top: 14px; left: 70%; width: 64px; height: 70px;
+    animation: glide 2.4s cubic-bezier(.2,.75,.25,1) .35s both;
+  }
+  @keyframes glide { from { transform: translateX(-75vw); } to { transform: none; } }
+  .hero-grid {
+    display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    gap: 3.5rem; align-items: center; padding-top: 1.5rem;
+  }
+  .hero h1 {
+    color: var(--white); font-size: clamp(3rem, 7.5vw, 5.6rem); font-weight: 700; letter-spacing: -.015em;
+  }
+  .role { margin-top: .9rem; font-size: clamp(1.25rem, 2.2vw, 1.6rem); color: var(--amber); font-weight: 500; }
+  .pitch { margin-top: 1.6rem; max-width: 34em; font-size: 1.125rem; color: var(--cleanroom); }
+  .actions { margin-top: 2.2rem; display: flex; flex-wrap: wrap; gap: .8rem; }
+  .btn {
+    display: inline-block; padding: .8rem 1.35rem; border-radius: 4px; font-weight: 600; text-decoration: none;
+    border: 2px solid var(--cleanroom); color: var(--white);
+  }
+  .btn:hover { background: rgba(220,233,245,.12); }
+  .btn.primary { background: var(--amber); border-color: var(--amber); color: var(--navy); }
+  .btn.primary:hover { background: #F2B53A; }
+  .portrait { position: relative; }
+  .portrait img {
+    width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 80%;
+    border-radius: 6px;
+  }
+  .portrait figcaption { margin-top: .7rem; font-size: .9rem; color: var(--steel); }
+
+  /* ---------- Three words ---------- */
+  .words { background: var(--cleanroom); padding: 3.5rem 0; }
+  .words p.lead { font-size: 1rem; color: var(--muted); }
+  .words ul { list-style: none; margin: .6rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: .2rem 2.6rem; }
+  .words li { font-family: var(--serif); font-weight: 700; color: var(--navy); font-size: clamp(2rem, 4.6vw, 3.4rem); line-height: 1.1; }
+
+  /* ---------- Sections ---------- */
+  section.block { padding: 5rem 0; }
+  .section-intro { max-width: 38em; margin-top: .8rem; color: var(--muted); }
+
+  /* ---------- Work ---------- */
+  .feature {
+    margin-top: 2.8rem; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 2.6rem; align-items: start;
+  }
+  .shot img { width: 100%; border-radius: 6px; aspect-ratio: 16 / 10; object-fit: cover; }
+  .shot figcaption { margin-top: .5rem; font-size: .85rem; color: var(--muted); }
+  .meta { margin-top: .4rem; color: var(--muted); font-size: .98rem; }
+  .points { margin: 1.1rem 0 0; padding-left: 1.15rem; }
+  .points li { margin-bottom: .45rem; }
+  .points li::marker { color: var(--amber); }
+  .install {
+    margin-top: 3.2rem; padding: 2.2rem 2.4rem; background: var(--paper);
+    border-left: 4px solid var(--amber); border-radius: 0 6px 6px 0;
+  }
+  .install .points { columns: 2; column-gap: 2.6rem; }
+  .install .points li { break-inside: avoid; }
+  .earlier { margin-top: 4rem; }
+  .earlier > h3 { font-size: 1.15rem; color: var(--muted); font-family: var(--sans); font-weight: 600; }
+  .pair { margin-top: 1.4rem; display: grid; grid-template-columns: 1fr 1fr; gap: 2.6rem; }
+
+  /* ---------- Career rail ---------- */
+  .career { background: var(--paper); }
+  .line { position: relative; margin-top: 3rem; list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+  .line::before {
+    content: ""; position: absolute; top: 9px; left: 0; right: 0; height: 3px; background: var(--steel); opacity: .6;
+  }
+  .stop { position: relative; padding-top: 2.2rem; }
+  .stop::before {
+    content: ""; position: absolute; top: 0; left: 0; width: 21px; height: 21px; border-radius: 50%;
+    background: var(--white); border: 3px solid var(--navy);
+  }
+  .stop.now::before { background: var(--amber); border-color: var(--amber); }
+  .years { font-weight: 600; color: var(--navy); }
+  .stop h3 { margin-top: .35rem; font-size: 1.2rem; }
+  .org { margin-top: .25rem; color: var(--muted); font-size: .98rem; }
+  .stop p.what { margin-top: .7rem; font-size: 1rem; }
+
+  /* ---------- Skills ---------- */
+  .skills-grid { margin-top: 2.6rem; display: grid; grid-template-columns: 1.3fr 1fr; gap: 3.5rem; }
+  .skills-grid h3 { font-size: 1.15rem; }
+  .plain { list-style: none; margin: 1rem 0 0; padding: 0; }
+  .plain li { padding: .55rem 0; border-bottom: 1px solid var(--cleanroom); }
+  .plain .sub { display: block; color: var(--muted); font-size: .95rem; }
+  .tools { margin-top: 2.2rem; }
+
+  /* ---------- Contact ---------- */
+  .contact { background: var(--navy); color: var(--cleanroom); padding: 5rem 0 3rem; }
+  .contact h2 { color: var(--white); }
+  .contact p.section-intro { color: var(--cleanroom); }
+  .contact .actions { margin-top: 2rem; }
+  .fine { margin-top: 4rem; font-size: .88rem; color: var(--steel); }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 900px) {
+    .hero-grid, .feature, .pair, .skills-grid { grid-template-columns: 1fr; gap: 2.2rem; }
+    .portrait { max-width: 380px; }
+    .install .points { columns: 1; }
+    .line { grid-template-columns: 1fr; gap: 2.4rem; padding-left: 2.4rem; }
+    .line::before { top: 0; bottom: 0; left: 9px; right: auto; width: 3px; height: auto; }
+    .stop { padding-top: 0; }
+    .stop::before { left: -2.4rem; top: .15rem; }
+    .oht { left: 62%; }
+  }
+  @media (max-width: 520px) {
+    section.block { padding: 3.6rem 0; }
+    .install { padding: 1.6rem 1.3rem; }
+    .btn { flex: 1 1 100%; text-align: center; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .oht { animation: none; }
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#work">Skip to my work</a>
+
+<header class="hero">
+  <div class="rail" aria-hidden="true">
+    <svg class="oht" viewBox="0 0 64 70" xmlns="http://www.w3.org/2000/svg">
+      <rect x="10" y="4" width="44" height="10" rx="2" fill="#8A9BAE"/>
+      <circle cx="18" cy="9" r="3" fill="#0E2A47"/>
+      <circle cx="46" cy="9" r="3" fill="#0E2A47"/>
+      <rect x="29" y="14" width="6" height="8" fill="#8A9BAE"/>
+      <rect x="6" y="22" width="52" height="40" rx="4" fill="#DCE9F5"/>
+      <rect x="12" y="30" width="18" height="10" rx="1.5" fill="#0E2A47"/>
+      <rect x="6" y="56" width="52" height="6" rx="2" fill="#E8A317"/>
+    </svg>
+  </div>
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Kyi Soe Han</h1>
+      <p class="role">AMHS Engineer, Singapore</p>
+      <p class="pitch">I keep overhead hoist transport running in semiconductor fabs. Mechatronic engineer with 4+ years of hands-on AMHS work in Singapore cleanrooms: Murata OHT maintenance, vehicle recovery, preventive and corrective maintenance, and installation of rails, OHB, EPLC and raceways. Before that, electrical design and system coordination on power projects in Myanmar.</p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:kyisoehan03@gmail.com">Email me</a>
+        <a class="btn" href="https://www.linkedin.com/in/kyi-soe-han-7b2944133/" target="_blank" rel="noopener">View my LinkedIn</a>
+        <a class="btn" href="https://wa.me/6591231645" target="_blank" rel="noopener">Message on WhatsApp</a>
+      </div>
+    </div>
+    <figure class="portrait">
+      <img src="assets/profile.jpg" alt="Kyi Soe Han in a white shirt at Marina Bay, Singapore, at night" width="645" height="1398">
+    </figure>
+  </div>
+</header>
+
+<main>
+  <div class="words">
+    <div class="wrap">
+      <p class="lead">Three words to describe me:</p>
+      <ul>
+        <li>Reliable</li>
+        <li>Adaptable</li>
+        <li>Disciplined</li>
+      </ul>
+    </div>
+  </div>
+
+  <section class="block" id="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <h2 id="work-title">What I've done so far</h2>
+      <p class="section-intro">AMHS work in Singapore semiconductor fabs, and earlier power and control projects in Myanmar.</p>
+
+      <article class="feature">
+        <figure class="shot">
+          <img src="assets/oht.jpg" alt="Overhead hoist transport vehicles on ceiling rails in a semiconductor cleanroom" width="780" height="432" loading="lazy">
+          <figcaption>Illustrative image</figcaption>
+        </figure>
+        <div>
+          <h3>Murata OHT maintenance and troubleshooting</h3>
+          <p class="meta">Semiconductor cleanrooms, Singapore, 2022 to now</p>
+          <ul class="points">
+            <li>Recover OHT vehicles by checking alarms, equipment condition, barcode alignment, sensors, cables and mechanical positioning.</li>
+            <li>Keep AMHS uptime and reliability through preventive and corrective maintenance.</li>
+            <li>Adjust barcodes and OHB for accurate vehicle identification, routing and material movement.</li>
+            <li>Review alarm and downtime data to find repeat faults, and trace them with root cause analysis.</li>
+            <li>Write SOPs, work instructions and training materials for maintenance and recovery tasks.</li>
+            <li>Work with engineers and AMHS tool vendors to resolve equipment issues.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="install">
+        <h3>AMHS installation, commissioning and handover</h3>
+        <p class="meta">B H S Kinetic Pte Ltd, Singapore</p>
+        <ul class="points">
+          <li>Installed raceways, EPLC systems, electrical panels, rails and OHB systems.</li>
+          <li>Led 2 workers during catwalk gate installation.</li>
+          <li>Supported testing, commissioning, acceptance testing and handover.</li>
+          <li>Supported equipment relocations and AMHS system upgrades.</li>
+          <li>Recorded findings, corrective actions, test results and equipment status.</li>
+          <li>Worked to cleanroom quality, safety and schedule requirements.</li>
+        </ul>
+      </article>
+
+      <div class="earlier">
+        <h3>Earlier projects in Myanmar</h3>
+        <div class="pair">
+          <article>
+            <figure class="shot">
+              <img src="assets/gensets.jpg" alt="Row of natural gas generator sets inside a power plant hall" width="627" height="371" loading="lazy">
+              <figcaption>Illustrative image</figcaption>
+            </figure>
+            <h3>8 × HSK78G natural gas generator sets</h3>
+            <p class="meta">Kyaw Magway project, Myanmar</p>
+            <ul class="points">
+              <li>Electrical power systems design.</li>
+              <li>Control and automation systems (DMC 8000).</li>
+              <li>Commissioning and troubleshooting.</li>
+              <li>System integration across interfaces.</li>
+            </ul>
+          </article>
+          <article>
+            <figure class="shot">
+              <img src="assets/substation.jpg" alt="Rendering of a GIS substation building with transformer yard" width="669" height="377" loading="lazy">
+              <figcaption>Illustrative image</figcaption>
+            </figure>
+            <h3>30MVA GIS substation</h3>
+            <p class="meta">Hlaing Township, Yangon, Myanmar</p>
+            <ul class="points">
+              <li>Supported design coordination and site execution.</li>
+              <li>Prepared AutoCAD 2D drawings and urgent 3D updates for site needs.</li>
+              <li>Coordinated with suppliers and engineers on technical clarifications.</li>
+              <li>Supported project execution, documentation and handover.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block career" aria-labelledby="career-title">
+    <div class="wrap">
+      <h2 id="career-title">Career</h2>
+      <ol class="line">
+        <li class="stop">
+          <span class="years">2017 to 2020</span>
+          <h3>Electrical Design Engineer</h3>
+          <p class="org">Barons and Fujikura EPC Co., Ltd, Yangon</p>
+          <p class="what">Managed GIS substation projects from design coordination to site execution. Produced AutoCAD 2D drawings and urgent 3D drawings.</p>
+        </li>
+        <li class="stop">
+          <span class="years">2020 to 2022</span>
+          <h3>Design Engineer</h3>
+          <p class="org">Cummins DKSH Myanmar Co., Ltd, Yangon</p>
+          <p class="what">Managed engineering documents and technical approvals, and prepared bidding and sales support documents.</p>
+        </li>
+        <li class="stop now">
+          <span class="years">2022 to now</span>
+          <h3>AMHS Installation &amp; Automation Support Engineer</h3>
+          <p class="org">B H S Kinetic Pte Ltd, Singapore</p>
+          <p class="what">AMHS installation, Murata OHT maintenance and recovery, troubleshooting and commissioning in semiconductor fabs.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="skills-title">
+    <div class="wrap">
+      <h2 id="skills-title">What I can do</h2>
+      <div class="skills-grid">
+        <div>
+          <h3>Engineering skills</h3>
+          <ul class="plain">
+            <li>OHT vehicle maintenance and recovery</li>
+            <li>Preventive and corrective maintenance</li>
+            <li>Fault isolation and root cause analysis</li>
+            <li>Installation, testing and commissioning</li>
+            <li>Electrical schematics and wiring diagrams</li>
+            <li>AutoCAD 2D and 3D</li>
+            <li>Technical documentation, SOPs and reports</li>
+            <li>Vendor and stakeholder coordination</li>
+            <li>EHS compliance</li>
+            <li>System integration support</li>
+          </ul>
+          <div class="tools">
+            <h3>Tools</h3>
+            <ul class="plain">
+              <li>Excel for data tracking and charts</li>
+              <li>Basic Python and SQL</li>
+              <li>ChatGPT and Microsoft Copilot for reports and documentation</li>
+              <li>MS Office</li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <h3>Education</h3>
+          <ul class="plain">
+            <li>B.E. (Hons) Mechatronic Engineering<span class="sub">University of Wolverhampton, 2013 to 2017. Second Class Honours (1st division)</span></li>
+          </ul>
+          <div class="tools">
+            <h3>Certifications</h3>
+            <ul class="plain">
+              <li>Google Project Management<span class="sub">2024</span></li>
+              <li>Workplace Safety and Health in Construction Sites<span class="sub">2022</span></li>
+              <li>Basic and Advanced Application Engineering Certificates<span class="sub">Cummins Learning Center, 2020</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <h2>Let's talk</h2>
+    <p class="section-intro">The quickest way to reach me is email, LinkedIn or WhatsApp.</p>
+    <div class="actions">
+      <a class="btn primary" href="mailto:kyisoehan03@gmail.com">kyisoehan03@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/kyi-soe-han-7b2944133/" target="_blank" rel="noopener">View my LinkedIn</a>
+      <a class="btn" href="https://wa.me/6591231645" target="_blank" rel="noopener">Message on WhatsApp</a>
+    </div>
+    <p class="fine">Kyi Soe Han, Singapore. Project images marked "Illustrative image" show the type of equipment, not the exact site.</p>
+  </div>
+</footer>
+</body>
+</html>
